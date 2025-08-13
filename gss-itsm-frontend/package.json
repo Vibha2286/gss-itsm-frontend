@@ -1,0 +1,92 @@
+{
+  "name": "gss-itsm-front",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@fortawesome/free-solid-svg-icons": "^6.6.0",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "@heroicons/react": "^2.1.5",
+    "@lottiefiles/react-lottie-player": "^3.6.0",
+    "@radix-ui/react-dropdown-menu": "^2.1.7",
+    "@radix-ui/react-select": "^2.1.7",
+    "@rails/actioncable": "^8.0.200",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "apexcharts": "^4.7.0",
+    "axios": "^1.9.0",
+    "chart.js": "^4.4.4",
+    "cloudinary-react": "^1.8.1",
+    "formik": "^2.4.6",
+    "gss-itsm-front": "file:",
+    "js-cookie": "^3.0.5",
+    "lodash.debounce": "^4.0.8",
+    "lottie-react": "^2.4.1",
+    "lucide-react": "^0.523.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-apexcharts": "^1.7.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.53.0",
+    "react-hot-toast": "^2.5.2",
+    "react-icons": "^5.3.0",
+    "react-router-dom": "^6.30.1",
+    "react-scripts": "^5.0.1",
+    "react-spinners": "^0.17.0",
+    "react-toastify": "^11.0.5",
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.18.5",
+    "yup": "^1.6.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "start:dev": "env-cmd -f .env.development react-scripts start",
+    "build:prod": "env-cmd -f .env.production react-scripts build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ],
+    "rules": {
+      "no-unused-vars": [
+        "warn",
+        {
+          "vars": "all",
+          "args": "after-used",
+          "ignoreRestSiblings": false
+        }
+      ],
+      "react/jsx-uses-vars": "warn"
+    }
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/plugin-transform-nullish-coalescing-operator": "^7.25.7",
+    "@babel/plugin-transform-optional-chaining": "^7.25.7",
+    "@babel/plugin-transform-private-property-in-object": "^7.25.7",
+    "@tailwindcss/forms": "^0.5.10",
+    "autoprefixer": "^10.4.20",
+    "env-cmd": "^10.1.0",
+    "eslint-webpack-plugin": "^4.2.0",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.12"
+  }
+}
